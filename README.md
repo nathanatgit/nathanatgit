@@ -11,7 +11,8 @@ I'm also interested in image processing and autonomous control.
 
 Projects driven by curiosity and personal interests.
 
-A big thank you to Claude and ChatGPT for helping me bring these projects to life! 🙂
+A big thank you to ~Claude and~ (F U Anthropic <img width="80" alt="image" src="https://github.com/user-attachments/assets/a356b9b5-19e0-4056-b16a-73061b7d5d5d" />) 
+ChatGPT for helping me bring these projects to life! 🙂
 
 <a href="https://github.com/nathanatgit/AppDualZuku"><img src="assets/appdualzuku.png" width="100%" alt="AppDualZuku: manage multiple app instances across workspaces with Shizuku"></a>
 
